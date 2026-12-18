@@ -13,7 +13,6 @@
 
 ############################################################################
 # @section Public
-# @description Useful Cargo functions.
 #
 
 emacs_plugin_init() {
@@ -28,7 +27,7 @@ emacs_plugin_init() {
     if [[ -n "${SSH_CONNECTION}" ]]; then
         typeset -g EDITOR=vim
     else
-        typeset -g EDITOR='emacsclient -nw'
+        typeset -g EDITOR='/opt/homebrew/bin/emacsclient -nw'
     fi
 
     if [[ -n "${ALTERNATE_EDITOR}" ]]; then
@@ -41,8 +40,9 @@ emacs_plugin_init() {
         typeset -g VISUAL=emacs
     fi
 
-    @zplugins_define_alias emacs emacs 'emacsclient -nw'
-    @zplugins_define_alias emacs gemacs 'emacsclient -c'
+    @zplugins_define_alias emacs emacs '/opt/homebrew/bin/emacsclient -nw'
+    @zplugins_define_alias emacs gemacs '/opt/homebrew/bin/emacsclient -c'
+    @zplugins_define_alias emacs wemacs '/opt/homebrew/bin/emacs'
 }
 
 # @internal
