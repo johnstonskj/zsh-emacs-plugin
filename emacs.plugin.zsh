@@ -26,7 +26,7 @@ emacs_plugin_init() {
         EMACS_CONF="${HOME}/.emacs.d"
     fi
 
-    @zplugins_envvar_save emacs EDITOR
+    zplugins_envvar_save emacs EDITOR
     if [[ -n "${SSH_CONNECTION}" ]]; then
         EDITOR=vim
     else
