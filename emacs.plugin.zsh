@@ -8,7 +8,8 @@
 #
 # Description:
 #
-#   Simple environment setup for using `emacs` as primary editor.
+# Set emacs `EMACS_CONF` environment variable, and common shell 
+# variables `EDITOR`, `ALTERNATE_EDITOR`, and `VISUAL` appropriately
 #
 
 zplugins_declare_plugin_dependencies brew
